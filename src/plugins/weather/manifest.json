@@ -1,0 +1,5 @@
+{
+  "name": "WeatherPlugin",
+  "displayName": "Weather Widget",
+  "entry": "./index.js"
+}

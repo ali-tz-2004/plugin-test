@@ -1,0 +1,5 @@
+{
+  "name": "CalculatorPlugin",
+  "displayName": "Simple Calculator",
+  "entry": "./index.js"
+}
